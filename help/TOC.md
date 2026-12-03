@@ -4,23 +4,24 @@ product: experience cloud
 user-guide-title: Notes de mise à jour d’Adobe Experience Cloud
 breadcrumb-title: Notes de mise à jour centrales
 user-guide-description: Découvrez les nouvelles fonctionnalités, les correctifs et les avis importants dans Adobe Experience Cloud et Experience Platform.
-user-guide-url: https://www.adobe.com/fr
+user-guide-url: https://www.adobe.com
 color: red
-source-git-commit: 06b54e22fdb841bcb4c6ecaf50336786e43839fd
+source-git-commit: 8bcf5fd3851c9536575aec3640d65959d236c5be
 workflow-type: tm+mt
-source-wordcount: '130'
+source-wordcount: '132'
 ht-degree: 91%
 ---
 
 # Nouveautés d’Adobe Experience Cloud {#experience-cloud}
 
 + [Notes de mise à jour de la version actuelle](current.md)
-+ {hide-from-toc}[Notes de mise à jour du statut du système &#x200B;](system-status-release-notes.md)
++ {hide-from-toc}[Notes de mise à jour du statut du système Adobe](system-status-release-notes.md)
 + Notes de mise à jour précédentes {#previous}
   + 2026 {#2026}
+    + [Novembre 2026](c-legacy-releases/2026/11082026.md)
     + [Octobre 2026](c-legacy-releases/2026/10152026.md)
     + [Septembre 2026](c-legacy-releases/2026/09112026.md)
-    + [août 2026](c-legacy-releases/2026/08142026.md)
+    + [Août 2026](c-legacy-releases/2026/08142026.md)
     + [Juillet 2026](c-legacy-releases/2026/07152026.md)
     + [Juin 2026](c-legacy-releases/2026/06112026.md)
     + [Avril 2026](c-legacy-releases/2026/04152026.md)
